@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "IAM-20381") (type "KiCad") (uri "C:/Users/TAM/Downloads/IAM-20381/IAM-20381.kicad_sym") (options "") (descr ""))
+	(lib (name "TPS63001DRCR") (type "KiCad") (uri "C:/Users/TAM/Downloads/TPS63001DRCR/TPS63001DRCR.kicad_sym") (options "") (descr ""))
+	(lib (name "COM-09032") (type "KiCad") (uri "C:/Users/TAM/Downloads/COM-09032/COM-09032.kicad_sym") (options "") (descr ""))
+)
