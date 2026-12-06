@@ -9913,30 +9913,6 @@
 			)
 		)
 	)
-	(global_label "VDD"
-		(shape input)
-		(at 218.44 91.44 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "862f51f1-b742-46f6-83ee-6a86f5f2b166")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 225.0538 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "PD9"
 		(shape input)
 		(at 242.57 95.25 180)
@@ -11041,30 +11017,6 @@
 			)
 		)
 	)
-	(global_label "VDD"
-		(shape input)
-		(at 191.77 106.68 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "dc849576-3315-4256-8467-212a97c7005a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 185.1562 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "PD2"
 		(shape input)
 		(at 191.77 63.5 180)
@@ -11721,6 +11673,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 218.44 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "02ea25c3-1afa-4ca3-95d3-e1e7e3aa3941")
+		(property "Reference" "#PWR0124"
+			(at 224.79 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 223.52 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 218.44 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9b0e01d0-280f-4ac1-a032-a90babb0a218")
+		)
+		(instances
+			(project "tam"
+				(path "/262cfacb-038c-4dc6-a18b-cb3a68b004ec"
+					(reference "#PWR0124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 53.34 153.67 90)
 		(unit 1)
@@ -11952,6 +11981,83 @@
 			(project "tam"
 				(path "/262cfacb-038c-4dc6-a18b-cb3a68b004ec"
 					(reference "SW101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 191.77 106.68 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0eb06ee4-1705-46ad-8123-7dbb540a3604")
+		(property "Reference" "#PWR0123"
+			(at 185.42 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 186.69 106.68 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 191.77 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 191.77 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 191.77 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4461525c-d1e3-48bf-ae2e-b3d4d77f6fb1")
+		)
+		(instances
+			(project "tam"
+				(path "/262cfacb-038c-4dc6-a18b-cb3a68b004ec"
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -15492,52 +15598,6 @@
 			(project "tam"
 				(path "/262cfacb-038c-4dc6-a18b-cb3a68b004ec"
 					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 2.54 1609.09)
-		(size 311.15 133.35)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "841c2a33-866a-4905-adf9-839d1d2b9274")
-		(property "Sheetname" "LED"
-			(at 2.54 1608.3784 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "LED.kicad_sch"
-			(at 2.54 1743.0246 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "tam"
-				(path "/262cfacb-038c-4dc6-a18b-cb3a68b004ec"
-					(page "10")
 				)
 			)
 		)

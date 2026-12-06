@@ -108,7 +108,7 @@ Summary of the main components:
 
 The PCB layout is part of the KiCad project in the `NgoHoangTam_task_PCB` folder.
 
-- **Board size:** 100 × 98 mm
+- **Board size:** 100 × 100 mm
 - **Layers:** 4
 
 

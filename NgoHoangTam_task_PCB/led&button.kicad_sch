@@ -463,18 +463,6 @@
 		(uuid "958ab960-4920-41a2-baa7-f3b92dcd5f44")
 	)
 	(junction
-		(at 97.79 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2a690d9f-4147-4750-a21e-cec4b94785e2")
-	)
-	(junction
-		(at 97.79 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2a9df0b5-4763-457c-82dc-fa0b9305c363")
-	)
-	(junction
 		(at 90.17 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -499,18 +487,6 @@
 		(uuid "84544fdb-1084-458a-bb3c-f64730fe771d")
 	)
 	(junction
-		(at 86.36 41.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a011241b-bdcc-48f9-aabe-072e968a560b")
-	)
-	(junction
-		(at 86.36 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b4b50740-f8ec-40fa-b946-47942850a390")
-	)
-	(junction
 		(at 66.04 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -533,16 +509,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fde52987-bc7d-4ea6-8e5f-160d8f57015f")
-	)
-	(wire
-		(pts
-			(xy 97.79 74.93) (xy 93.98 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "098316f6-83db-40be-894e-fa93c83d8ee0")
 	)
 	(wire
 		(pts
@@ -646,16 +612,6 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 67.31) (xy 97.79 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "672c04db-c24d-4641-8a56-dcb1365df6c1")
-	)
-	(wire
-		(pts
 			(xy 86.36 91.44) (xy 90.17 91.44)
 		)
 		(stroke
@@ -666,36 +622,6 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 41.91) (xy 97.79 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b0b21a3-f5c1-4d2f-8185-3848cb86d0d6")
-	)
-	(wire
-		(pts
-			(xy 86.36 67.31) (xy 86.36 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b238459-dfda-4564-a5ca-1ef992dbf07c")
-	)
-	(wire
-		(pts
-			(xy 96.52 67.31) (xy 97.79 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ce443be-3bff-4771-9b7f-f41e80e0b093")
-	)
-	(wire
-		(pts
 			(xy 101.6 91.44) (xy 101.6 99.06)
 		)
 		(stroke
@@ -703,16 +629,6 @@
 			(type default)
 		)
 		(uuid "7dde9971-73d5-4c76-a0e5-92d2f9947ebe")
-	)
-	(wire
-		(pts
-			(xy 96.52 41.91) (xy 97.79 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "839f30d4-58a9-4f2e-a1aa-f09a74b7d327")
 	)
 	(wire
 		(pts
@@ -796,16 +712,6 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 41.91) (xy 86.36 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec9b7a2e-0334-4856-b027-081cbeb51138")
-	)
-	(wire
-		(pts
 			(xy 73.66 41.91) (xy 73.66 49.53)
 		)
 		(stroke
@@ -813,36 +719,6 @@
 			(type default)
 		)
 		(uuid "f331600f-5612-49ec-acdf-5583550e2874")
-	)
-	(wire
-		(pts
-			(xy 86.36 41.91) (xy 86.36 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f94dca38-d34c-441e-9779-5af43088dbc0")
-	)
-	(wire
-		(pts
-			(xy 82.55 67.31) (xy 86.36 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc26f711-0789-48a7-a5a9-c75c19985b3f")
-	)
-	(wire
-		(pts
-			(xy 97.79 49.53) (xy 93.98 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fec997fb-9407-43ed-8c77-568f628e3d6a")
 	)
 	(global_label "PC13"
 		(shape input)
@@ -905,54 +781,6 @@
 		(uuid "864d1d08-5da1-4126-9105-2437e8955866")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 45.3353 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "PC12"
-		(shape input)
-		(at 82.55 67.31 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cf7625f7-73a0-4977-a4c2-280725e2e971")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 74.6058 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "PD2"
-		(shape input)
-		(at 82.55 41.91 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e0c15aff-d9ef-44a4-bac6-ad7953980e93")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 75.8153 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1144,86 +972,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 91.44 41.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "14723e2f-a27c-40fa-93b8-c8886058dd99")
-		(property "Reference" "SW904"
-			(at 91.44 34.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 91.44 36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
-			(at 91.44 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 91.44 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d903dd0b-984b-42b2-af99-364da134e5f2")
-		)
-		(pin "1"
-			(uuid "54adbe75-dea4-4621-95b2-efbdc235ebe3")
-		)
-		(instances
-			(project "tam"
-				(path "/262cfacb-038c-4dc6-a18b-cb3a68b004ec/c91528d6-ecb5-4d43-8706-55030077dc83"
-					(reference "SW904")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 66.04 74.93 90)
 		(unit 1)
@@ -1297,86 +1045,6 @@
 			(project "tam"
 				(path "/262cfacb-038c-4dc6-a18b-cb3a68b004ec/c91528d6-ecb5-4d43-8706-55030077dc83"
 					(reference "C902")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 91.44 67.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "23b80bd5-12f6-4270-b746-a0c70fb0daea")
-		(property "Reference" "SW905"
-			(at 91.44 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 91.44 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
-			(at 91.44 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 91.44 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5af4f17a-cafc-4fed-93fb-b8421cf1bf57")
-		)
-		(pin "1"
-			(uuid "a4995d6a-f1f3-416f-a3e3-e10ecd7be080")
-		)
-		(instances
-			(project "tam"
-				(path "/262cfacb-038c-4dc6-a18b-cb3a68b004ec/c91528d6-ecb5-4d43-8706-55030077dc83"
-					(reference "SW905")
 					(unit 1)
 				)
 			)
@@ -1463,162 +1131,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 97.79 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "34b64747-e15f-4242-84de-b56e893da4cf")
-		(property "Reference" "#PWR0905"
-			(at 97.79 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 97.028 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 97.79 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 97.79 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "930acab8-f11d-48a1-b409-172465a78bea")
-		)
-		(instances
-			(project "tam"
-				(path "/262cfacb-038c-4dc6-a18b-cb3a68b004ec/c91528d6-ecb5-4d43-8706-55030077dc83"
-					(reference "#PWR0905")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 90.17 74.93 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "500fcd12-2ec5-4184-8710-e0e60022738e")
-		(property "Reference" "C905"
-			(at 90.424 70.358 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 90.424 78.74 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 93.98 73.9648 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 90.17 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 90.17 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "22c744ea-7a5f-4c9c-8edb-bf018a58cab0")
-		)
-		(pin "2"
-			(uuid "1f665035-137c-454d-a232-d67b6c62fd3a")
-		)
-		(instances
-			(project "tam"
-				(path "/262cfacb-038c-4dc6-a18b-cb3a68b004ec/c91528d6-ecb5-4d43-8706-55030077dc83"
-					(reference "C905")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 67.31 67.31 0)
 		(unit 1)
@@ -1693,83 +1205,6 @@
 			(project "tam"
 				(path "/262cfacb-038c-4dc6-a18b-cb3a68b004ec/c91528d6-ecb5-4d43-8706-55030077dc83"
 					(reference "SW902")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 97.79 49.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "59e1f935-6c75-4c85-a0e2-c8b1eb138e63")
-		(property "Reference" "#PWR0904"
-			(at 97.79 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 97.028 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 97.79 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 97.79 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 97.79 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fa6439ff-1bf6-4860-a778-7b48748e0637")
-		)
-		(instances
-			(project "tam"
-				(path "/262cfacb-038c-4dc6-a18b-cb3a68b004ec/c91528d6-ecb5-4d43-8706-55030077dc83"
-					(reference "#PWR0904")
 					(unit 1)
 				)
 			)
@@ -2164,85 +1599,6 @@
 			(project "tam"
 				(path "/262cfacb-038c-4dc6-a18b-cb3a68b004ec/c91528d6-ecb5-4d43-8706-55030077dc83"
 					(reference "C903")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 90.17 49.53 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d75861e2-ec17-4f4f-81d9-ffd014f157f0")
-		(property "Reference" "C904"
-			(at 90.424 44.958 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 90.424 53.34 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 93.98 48.5648 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 90.17 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 90.17 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "39a45674-e89f-41ad-b892-917da6ea257d")
-		)
-		(pin "2"
-			(uuid "4335f7d5-e03a-447a-b737-5538bde69f54")
-		)
-		(instances
-			(project "tam"
-				(path "/262cfacb-038c-4dc6-a18b-cb3a68b004ec/c91528d6-ecb5-4d43-8706-55030077dc83"
-					(reference "C904")
 					(unit 1)
 				)
 			)
