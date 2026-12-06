@@ -1,7 +1,12 @@
-﻿.history/
-*-backups/
-_autosave-*
+﻿# KiCad backup files
 *.bak
-*.lck
 *.kicad_prl
-fp-info-cache
+*.lck
+~*
+
+# VS Code history
+.history/
+
+# Temporary files
+*.tmp
+*.swp
