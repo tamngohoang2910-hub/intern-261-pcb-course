@@ -118,7 +118,7 @@ The PCB layout is part of the KiCad project in the `NgoHoangTam_task_PCB` folder
 |---|---|---|
 | Signal track width | 0.25 mm | |
 | Power track width | 0.6 mm - 1.0 mm | 0.6 mm (3V3 track), 1.0 mm (5V track) |
-| Via size (drill / pad) | … | Minimum drill 0.3 mm |
+| Via size (diameter / hole ) | 0.6 / 0.3 | |
 | Clearance | 0.2 mm | Default net class |
 | Minimum annular ring | 0.1 mm | |
 
