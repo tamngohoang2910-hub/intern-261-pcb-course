@@ -42,7 +42,7 @@ Images captured from the KiCad 3D Viewer.
 |---|---|
 | Input voltage | 5 V via USB-B, or external supply via DC jack (J7) |
 | On-board supply | 3.3 V (TPS63001 buck-boost) and an LDO |
-| Supported interfaces | SWD (on-board ST-Link), UART (CH340C, USART2), I2C (LCD via PCF8574AT), SPI (MicroSD), CAN (MCP2515 + SN65HVD230), ADC (joystick), GPIO (5 push buttons, IO headers) |
+| Supported interfaces | SWD (on-board ST-Link), UART (CH340C, USART2), I2C (LCD via PCF8574AT), SPI (MicroSD), CAN (MCP2515 + SN65HVD230), ADC joystick (COM-09032), GPIO (5 push buttons, IO headers) |
 | Board size | 100 × 98 mm |
 | Layers | 4 |
 
@@ -56,7 +56,7 @@ flowchart TB
     CH340["CH340C<br/>USB-UART"] -- USART2 --> MCU["STM32F407VET6"]
     MCU -- I2C --> PCF["PCF8574AT"] --> LCD["Character LCD"]
     MCU -- SPI --> SD["MicroSD"]
-    JOY["Analog joystick"] -- ADC --> MCU
+    JOY["COM-09032"] -- ADC --> MCU
     BTN["4 push buttons"] -- GPIO --> MCU
     CAN["CAN node<br/>MCP2515 + SN65HVD230"]
 ```
